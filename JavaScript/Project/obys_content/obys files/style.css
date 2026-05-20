@@ -509,9 +509,10 @@ html,body{
     color: #000;
     text-transform: capitalize;
     font-size: 1vw;
-    font-weight: 500;
+    font-weight: 800;
     scale: 0;
     opacity: 0;
+    
     -webkit-transition: all ease 0.3s;
     -o-transition: all ease 0.3s;
     transition: all ease 0.3s;

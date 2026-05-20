@@ -271,7 +271,6 @@ function flag(){
 // Sirf loader call karein, wo apne aap crsrAnimation ko call kar lega
 locomotiveAnimation();
 loader();
-crsrAnimation();
 flag();
 underline()
 waveEffect()
